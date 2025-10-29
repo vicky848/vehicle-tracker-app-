@@ -1,6 +1,62 @@
+Vehicle Movement Tracker (React + Leaflet)
+
+A vehicle tracking simulation app built with React.js and React Leaflet, showing a car moving smoothly along a predefined route on a map.
+This project demonstrates dynamic route visualization, smooth animation, speed calculation, and interactive controls (Play, Pause, Reset).
+
+
+
+Features 
+
+
+
+
+Real-time Vehicle Animation – Car moves smoothly between coordinates
+Dynamic Route Visualization – Red line shows live progress along path
+Full Route Overview – Gray line displays the complete journey
+Live Vehicle Metadata – Latitude, Longitude, Timestamp, and Speed (km/h)
+Live Vehicle Metadata – Latitude, Longitude, Timestamp, and Speed (km/h)
+ Play / Pause / Reset Controls
+ Auto-Follow Map – Map automatically pans as the car moves
+ Responsive UI – Works on desktop and mobile devices
+
+
+ Tech Stack
+
+React.js – Frontend framework
+
+React Leaflet – Interactive maps
+
+Leaflet.js – Map rendering and icons
+
+HTML5 / CSS3 (Responsive)
+
+JavaScript (ES6)
+
+Clone the repository 
+https://github.com/vicky848/vehicle-tracker-app-.git
+
+
+
+Install dependencies 
+
+npm install
+
+
+Run the app 
+
+npm start
+
+Open in browser → http://localhost:3000
+
+
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+
 
 ## Available Scripts
 
